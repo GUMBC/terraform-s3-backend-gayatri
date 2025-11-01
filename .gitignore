@@ -1,0 +1,11 @@
+# Terraform files to ignore
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.crash
+.terraform/
+.terraform.lock.hcl
+
+# macOS system files
+.DS_Store
+
